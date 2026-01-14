@@ -1,0 +1,164 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+        "h3": "text-2xl font-semibold tracking-tight",
+        "h4": "text-xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "body_sm": "text-sm leading-relaxed text-muted-foreground",
+        "caption": "text-xs text-muted-foreground uppercase tracking-wider"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0e7490",
+          "foreground": "#ffffff",
+          "hover": "#155e75",
+          "light": "#ecfeff"
+        },
+        "secondary": {
+          "DEFAULT": "#0f172a",
+          "foreground": "#ffffff",
+          "hover": "#1e293b"
+        },
+        "accent": {
+          "DEFAULT": "#f59e0b",
+          "foreground": "#ffffff",
+          "hover": "#d97706"
+        },
+        "background": {
+          "DEFAULT": "#f8fafc",
+          "paper": "#ffffff",
+          "subtle": "#f1f5f9"
+        },
+        "status": {
+          "success": "#10b981",
+          "warning": "#f59e0b",
+          "error": "#ef4444",
+          "info": "#3b82f6"
+        }
+      },
+      "usage": {
+        "header_bg": "bg-white/80 backdrop-blur-md border-b border-slate-200",
+        "body_bg": "bg-slate-50",
+        "card_bg": "bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all",
+        "primary_btn": "bg-cyan-700 hover:bg-cyan-800 text-white shadow-sm",
+        "secondary_btn": "bg-slate-900 hover:bg-slate-800 text-white",
+        "accent_btn": "bg-amber-500 hover:bg-amber-600 text-white font-semibold"
+      }
+    },
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "section_padding": "py-16 md:py-24",
+      "element_gap": "gap-6 md:gap-8"
+    },
+    "visual_enhancers": {
+      "radius": "rounded-lg",
+      "shadows": {
+        "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]",
+        "dropdown": "shadow-[0_4px_20px_rgba(0,0,0,0.08)]",
+        "hover": "shadow-[0_8px_30px_rgba(0,0,0,0.12)]"
+      },
+      "borders": "border border-slate-200",
+      "glass": "bg-white/70 backdrop-blur-lg border border-white/20"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "h-11 px-8 rounded-lg bg-cyan-700 text-white hover:bg-cyan-800 transition-colors font-medium",
+      "outline": "h-11 px-8 rounded-lg border-2 border-slate-200 hover:border-cyan-700 hover:text-cyan-700 transition-colors font-medium bg-transparent",
+      "ghost": "h-10 px-4 rounded-lg hover:bg-slate-100 text-slate-600 hover:text-slate-900 transition-colors"
+    },
+    "cards": {
+      "product": "group relative bg-white rounded-xl border border-slate-200 p-4 hover:border-cyan-200 hover:shadow-lg transition-all duration-300",
+      "feature": "bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:bg-white hover:shadow-md transition-all"
+    },
+    "inputs": {
+      "default": "h-11 rounded-lg border-slate-200 focus:border-cyan-500 focus:ring-cyan-500/20 bg-white"
+    },
+    "badges": {
+      "category": "px-3 py-1 rounded-full text-xs font-medium bg-cyan-50 text-cyan-700 border border-cyan-100",
+      "stock": "px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wide"
+    }
+  },
+  "layout_strategies": {
+    "hero_section": {
+      "type": "split_asymmetric",
+      "structure": "grid grid-cols-1 lg:grid-cols-12 gap-12 items-center",
+      "left_col": "lg:col-span-7 space-y-8",
+      "right_col": "lg:col-span-5 relative h-[500px] rounded-2xl overflow-hidden shadow-2xl"
+    },
+    "product_grid": {
+      "type": "sidebar_layout",
+      "structure": "grid grid-cols-1 lg:grid-cols-4 gap-8",
+      "sidebar": "lg:col-span-1 space-y-8 sticky top-24 h-fit",
+      "main": "lg:col-span-3 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"
+    },
+    "bento_grid": {
+      "wrapper": "grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[minmax(180px,auto)]",
+      "large_item": "md:col-span-2 md:row-span-2",
+      "tall_item": "md:row-span-2"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_main": {
+        "url": "https://images.unsplash.com/photo-1580281657527-47f249e8f4df?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxwaGFybWFjaXN0JTIwY2hlY2tpbmclMjBpbnZlbnRvcnklMjB0YWJsZXR8ZW58MHx8fHwxNzY4Mzk3MjE1fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Pharmacist checking inventory with tablet",
+        "usage": "Hero section right side image"
+      },
+      "warehouse_bg": {
+        "url": "https://images.unsplash.com/photo-1724709162875-fe100dd0e04b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHw0fHxwaGFybWFjZXV0aWNhbCUyMHdhcmVob3VzZSUyMHNoZWx2ZXMlMjBtZWRpY2luZSUyMGJveGVzfGVufDB8fHx8MTc2ODM5NzIxMnww&ixlib=rb-4.1.0&q=85",
+        "alt": "Pharmaceutical warehouse distribution center",
+        "usage": "About Us section or Background overlay"
+      },
+      "delivery_logistics": {
+        "url": "https://images.unsplash.com/photo-1681514583222-0579e6835666?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwZGVsaXZlcnklMjB2YW4lMjBsb2dpc3RpY3N8ZW58MHx8fHwxNzY4Mzk3MjE3fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Medical delivery van",
+        "usage": "Services or Logistics section"
+      },
+      "product_generic": {
+        "url": "https://images.unsplash.com/photo-1671108503276-1d3d5ab23a3a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxhc3NvcnRlZCUyMG1lZGljaW5lJTIwYm90dGxlcyUyMGFuZCUyMHBpbGxzJTIwY2xlYW4lMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc2ODM5NzIyMHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Medicine bottles on shelf",
+        "usage": "Product category backgrounds or generic product placeholder"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred": ["Pill", "Truck", "ShieldCheck", "Stethoscope", "Building2", "FileText", "Search", "Menu", "X", "ChevronRight", "Phone", "Mail", "MapPin"]
+    }
+  },
+  "universal_guidelines": {
+    "general": [
+      "Use 'Manrope' for all headings to give a modern, clean medical feel.",
+      "Use 'Inter' for body text to ensure maximum legibility for technical medical data.",
+      "Primary color is Cyan-700 (#0e7490). Use it for primary actions and branding.",
+      "Accent color is Amber-500 (#f59e0b). Use ONLY for 'Enquire' or 'Order' CTAs to drive conversion.",
+      "Avoid pure black. Use Slate-900 (#0f172a) for text and dark backgrounds.",
+      "Use ample whitespace (padding-y-24) between sections to convey cleanliness and sterility.",
+      "All interactive elements must have a hover state (brightness-110 or translate-y-1).",
+      "Use 'sonner' for all toast notifications.",
+      "Ensure all images have alt text for accessibility.",
+      "Do not use gradients for text. Keep it solid and high-contrast."
+    ],
+    "accessibility": [
+      "Ensure contrast ratio of at least 4.5:1 for normal text.",
+      "Use semantic HTML5 tags (main, section, article, nav).",
+      "Focus states must be visible (ring-2 ring-cyan-500).",
+      "All inputs must have associated labels."
+    ],
+    "testing": [
+      "Add data-testid attributes to all interactive elements (buttons, inputs, links).",
+      "Format: data-testid='section-element-action' (e.g., 'hero-cta-button')."
+    ]
+  }
+}
